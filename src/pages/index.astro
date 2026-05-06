@@ -1,0 +1,505 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+
+  <!-- NAV -->
+  <header id="nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 h-16 flex items-center justify-between">
+      <a href="/" class="font-display font-black text-xl tracking-widest text-conduit-text uppercase">
+        Conduit<span class="text-conduit-orange">.</span>Group
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#services" class="text-sm font-mono text-conduit-muted hover:text-conduit-text transition-colors tracking-wide uppercase">Services</a>
+        <a href="#track-record" class="text-sm font-mono text-conduit-muted hover:text-conduit-text transition-colors tracking-wide uppercase">Track Record</a>
+        <a href="#why" class="text-sm font-mono text-conduit-muted hover:text-conduit-text transition-colors tracking-wide uppercase">Why Us</a>
+        <a href="#contact" class="ml-2 px-5 py-2 bg-conduit-orange text-white text-sm font-body font-semibold tracking-wide hover:bg-conduit-orange-dim transition-colors">
+          Get a Quote
+        </a>
+      </nav>
+      <button id="menu-btn" class="md:hidden text-conduit-muted hover:text-conduit-text" aria-label="Menu">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-conduit-border-dim bg-conduit-surface px-6 py-4 space-y-3">
+      <a href="#services" class="block text-sm font-mono text-conduit-muted hover:text-conduit-text uppercase tracking-wide py-1">Services</a>
+      <a href="#track-record" class="block text-sm font-mono text-conduit-muted hover:text-conduit-text uppercase tracking-wide py-1">Track Record</a>
+      <a href="#why" class="block text-sm font-mono text-conduit-muted hover:text-conduit-text uppercase tracking-wide py-1">Why Us</a>
+      <a href="#contact" class="block mt-2 px-5 py-2 bg-conduit-orange text-white text-sm font-semibold text-center">Get a Quote</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-section relative min-h-screen flex flex-col justify-center overflow-hidden pt-16">
+    <div class="blueprint-grid absolute inset-0 pointer-events-none"></div>
+    <div class="noise-overlay absolute inset-0 pointer-events-none opacity-[0.025]"></div>
+    <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-conduit-orange opacity-[0.04] rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-conduit-blue opacity-[0.05] rounded-full blur-[100px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 py-24">
+      <div class="max-w-4xl">
+        <div class="flex items-center gap-3 mb-8 reveal">
+          <span class="h-px w-10 bg-conduit-orange"></span>
+          <span class="font-mono text-xs text-conduit-orange tracking-[0.2em] uppercase">Commercial IT Infrastructure</span>
+        </div>
+
+        <h1 class="font-display font-black uppercase leading-[0.92] text-conduit-text reveal reveal-delay-1">
+          <span class="block text-[clamp(3.5rem,9vw,8rem)]">We Build What</span>
+          <span class="block text-[clamp(3.5rem,9vw,8rem)] text-conduit-orange">Enterprise</span>
+          <span class="block text-[clamp(3.5rem,9vw,8rem)]">Runs On.</span>
+        </h1>
+
+        <p class="mt-8 text-lg text-conduit-muted font-body font-light max-w-2xl leading-relaxed reveal reveal-delay-2">
+          From structured cabling to full server room buildouts — Conduit Group delivers end-to-end IT infrastructure for corporate offices, retail chains, and data centers across the United States.
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row gap-4 reveal reveal-delay-3">
+          <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 bg-conduit-orange text-white font-semibold text-base tracking-wide hover:bg-conduit-orange-dim transition-all shadow-orange-soft group">
+            Request a Quote
+            <svg class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#services" class="inline-flex items-center justify-center px-8 py-4 border border-conduit-border-dim text-conduit-muted font-semibold text-base tracking-wide hover:text-conduit-text hover:border-conduit-text transition-all">
+            Our Services
+          </a>
+        </div>
+      </div>
+
+      <div class="absolute bottom-10 right-10 hidden lg:block font-mono text-xs text-conduit-muted opacity-40 space-y-1 text-right">
+        <div>NJ → NATIONWIDE</div>
+        <div>STRUCTURED CABLING · FIBER · RACK/STACK</div>
+        <div class="text-conduit-orange">conduitgroup.us</div>
+      </div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 pb-10">
+      <div class="flex flex-wrap gap-x-10 gap-y-3 reveal reveal-delay-3">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 bg-conduit-orange rounded-full"></span>
+          <span class="font-mono text-xs text-conduit-muted uppercase tracking-widest">Enterprise-Grade</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 bg-conduit-orange rounded-full"></span>
+          <span class="font-mono text-xs text-conduit-muted uppercase tracking-widest">Nationwide Reach</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 bg-conduit-orange rounded-full"></span>
+          <span class="font-mono text-xs text-conduit-muted uppercase tracking-widest">End-to-End Execution</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-28 bg-conduit-surface border-t border-conduit-border-dim">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="mb-16 reveal">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="h-px w-10 bg-conduit-orange"></span>
+          <span class="font-mono text-xs text-conduit-orange tracking-[0.2em] uppercase">What We Do</span>
+        </div>
+        <h2 class="font-display font-black text-[clamp(2.5rem,5vw,4rem)] uppercase text-conduit-text leading-tight">
+          Full-Stack<br />Infrastructure Services
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-conduit-border-dim">
+        {[
+          {
+            num: '01',
+            title: 'Structured Cabling',
+            desc: 'CAT5e, CAT6, and CAT6A horizontal and backbone cabling for office, retail, and enterprise environments. Every run tested, certified, and documented to TIA/EIA standards.',
+            tags: ['CAT6A', 'TIA-568', 'ANSI/TIA-606'],
+          },
+          {
+            num: '02',
+            title: 'Fiber Optic Installation',
+            desc: 'Single-mode and multimode fiber runs, termination, fusion splicing, and OTDR certification. Inter-building backbone, high-density data center interconnects, and campus distribution.',
+            tags: ['SM/MM Fiber', 'OTDR Cert', 'Fusion Splice'],
+          },
+          {
+            num: '03',
+            title: 'Network Infrastructure',
+            desc: 'Switch installation, patch panel builds, structured rack cabling, and wireless access point deployment. We configure what we install — a single vendor from cable pull to network handoff.',
+            tags: ['Rack Cabling', 'Patch Panels', 'WAP Deployment'],
+          },
+          {
+            num: '04',
+            title: 'Rack & Stack / Server Rooms',
+            desc: 'Complete server room and data closet buildouts. Power distribution, cooling layout, rack installation, cable management, and equipment staging. Turnkey, ready to run.',
+            tags: ['IDF/MDF', 'PDU Install', 'Cable Management'],
+          },
+          {
+            num: '05',
+            title: 'Security & Surveillance',
+            desc: 'IP and analog CCTV camera installation, DVR/NVR rack mounting, access control cabling, and intercom systems. Full site coverage from conduit to commissioning.',
+            tags: ['CCTV', 'IP Cameras', 'Access Control'],
+          },
+          {
+            num: '06',
+            title: 'Call Center & Voice',
+            desc: 'VoIP cabling, workstation wiring, phone system infrastructure, and patch panel builds for call center environments. High-density, high-reliability voice infrastructure at any scale.',
+            tags: ['VoIP Cabling', 'Call Center', 'PBX Infrastructure'],
+          },
+        ].map((service) => (
+          <div class="service-card bg-conduit-bg p-8 lg:p-10 group reveal">
+            <div class="flex items-start justify-between mb-6">
+              <span class="font-mono text-4xl font-bold text-conduit-orange opacity-60 group-hover:opacity-100 transition-opacity leading-none">{service.num}</span>
+              <span class="w-8 h-px bg-conduit-orange mt-3 group-hover:w-16 transition-all duration-500"></span>
+            </div>
+            <h3 class="font-display font-bold text-2xl uppercase text-conduit-text mb-3 tracking-wide">{service.title}</h3>
+            <p class="text-conduit-muted text-sm leading-relaxed font-light mb-6">{service.desc}</p>
+            <div class="flex flex-wrap gap-2">
+              {service.tags.map(tag => (
+                <span class="font-mono text-xs px-2 py-1 border border-conduit-border-dim text-conduit-muted">{tag}</span>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <!-- Remote Services — full-width, visually distinct -->
+      <div class="mt-px bg-conduit-surface-2 border border-conduit-border p-8 lg:p-10 reveal">
+        <div class="flex flex-col lg:flex-row lg:items-start gap-8">
+          <div class="flex-shrink-0">
+            <span class="font-mono text-4xl font-bold text-conduit-orange opacity-60 leading-none">07</span>
+          </div>
+          <div class="flex-1">
+            <div class="flex items-center gap-3 mb-3">
+              <h3 class="font-display font-bold text-2xl uppercase text-conduit-text tracking-wide">Remote IT & Software Configuration</h3>
+              <span class="font-mono text-xs px-2 py-1 bg-conduit-orange text-white uppercase tracking-wide">Remote</span>
+            </div>
+            <p class="text-conduit-muted text-sm leading-relaxed font-light max-w-3xl mb-6">
+              Once the hardware is in place, we handle the software layer remotely. OS installation and configuration, application deployment, network device setup, server provisioning, and ongoing remote support — all delivered via secure remote desktop. No need for a second vendor.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              {['OS Setup', 'Software Deployment', 'Network Config', 'Server Provisioning', 'Remote Support', 'RDP / Remote Access'].map(tag => (
+                <span class="font-mono text-xs px-2 py-1 border border-conduit-border-dim text-conduit-muted">{tag}</span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRACK RECORD -->
+  <section id="track-record" class="py-28 bg-conduit-bg relative overflow-hidden">
+    <div class="absolute inset-0 blueprint-grid opacity-40 pointer-events-none"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[300px] bg-conduit-orange opacity-[0.04] blur-[80px] pointer-events-none rounded-full"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="text-center mb-20 reveal">
+        <div class="flex items-center justify-center gap-3 mb-4">
+          <span class="h-px w-10 bg-conduit-orange"></span>
+          <span class="font-mono text-xs text-conduit-orange tracking-[0.2em] uppercase">Enterprise Track Record</span>
+          <span class="h-px w-10 bg-conduit-orange"></span>
+        </div>
+        <h2 class="font-display font-black text-[clamp(2.5rem,5vw,4.5rem)] uppercase text-conduit-text leading-tight">
+          Built for Enterprise.<br />Proven at Scale.
+        </h2>
+        <p class="mt-6 text-conduit-muted font-light text-lg max-w-2xl mx-auto leading-relaxed">
+          We've executed infrastructure projects for national retail chains including <span class="text-conduit-text font-medium">Walgreens</span> and <span class="text-conduit-text font-medium">Amazon Fresh</span> locations across the United States — coordinating with general contractors, meeting enterprise timelines, and delivering to specification every time.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-conduit-border-dim mb-16">
+        {[
+          { label: 'National Retail', desc: 'Multi-site infrastructure rollouts for national retail chains. We understand enterprise project management, documentation requirements, and zero-downtime installation.' },
+          { label: 'Commercial Real Estate', desc: 'Office tenant buildouts, campus networks, and building-wide structured cabling. One vendor from conduit to certification, coordinating with GCs and AV teams.' },
+          { label: 'Data Centers', desc: 'High-density rack cabling, fiber backbone installation, and structured MDA/HDA layouts. We work to BICSI and TIA-942 standards for mission-critical environments.' },
+        ].map(item => (
+          <div class="bg-conduit-surface p-8 lg:p-10 reveal">
+            <div class="w-8 h-1 bg-conduit-orange mb-6"></div>
+            <h3 class="font-display font-bold text-xl uppercase text-conduit-text mb-3 tracking-wide">{item.label}</h3>
+            <p class="text-conduit-muted text-sm leading-relaxed font-light">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="border border-conduit-border p-8 lg:p-12 reveal">
+        <div class="flex flex-col lg:flex-row items-start lg:items-center gap-8">
+          <div class="flex-1">
+            <p class="font-display font-bold text-2xl uppercase text-conduit-text leading-snug">
+              "Enterprise timelines are non-negotiable.<br class="hidden lg:block" /> We're built to meet them."
+            </p>
+          </div>
+          <div class="flex-shrink-0">
+            <a href="#contact" class="inline-flex items-center gap-2 px-8 py-4 bg-conduit-orange text-white font-semibold text-base hover:bg-conduit-orange-dim transition-colors">
+              Start a Project
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CONDUIT -->
+  <section id="why" class="py-28 bg-conduit-surface border-t border-conduit-border-dim">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="mb-16 reveal">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="h-px w-10 bg-conduit-orange"></span>
+          <span class="font-mono text-xs text-conduit-orange tracking-[0.2em] uppercase">Why Conduit Group</span>
+        </div>
+        <h2 class="font-display font-black text-[clamp(2.5rem,5vw,4rem)] uppercase text-conduit-text leading-tight">
+          The Infrastructure<br />Partner You Keep.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16">
+        {[
+          {
+            num: '01',
+            title: 'Enterprise Track Record',
+            desc: "We've done Walgreens. We've done Amazon Fresh. We understand what enterprise project managers need — documentation, timelines, and zero surprises. We bring that discipline to every job.",
+          },
+          {
+            num: '02',
+            title: 'Nationwide Reach',
+            desc: 'Headquartered in New Jersey, deployed coast-to-coast. No project is too far, no buildout too complex. One team, consistent quality, no matter where your locations are.',
+          },
+          {
+            num: '03',
+            title: 'End-to-End Execution',
+            desc: 'From site survey and design through installation, testing, and final certification — we own the whole job. One vendor, full accountability, no handoff gaps.',
+          },
+          {
+            num: '04',
+            title: 'Zero Surprises',
+            desc: "We scope it right. We price it right. We execute on schedule. Our clients don't get mystery change orders or missed milestones. We treat your deadline like our reputation depends on it — because it does.",
+          },
+        ].map(item => (
+          <div class="flex gap-6 reveal">
+            <div class="flex-shrink-0 pt-1">
+              <span class="font-mono text-5xl font-bold text-conduit-orange opacity-30 leading-none">{item.num}</span>
+            </div>
+            <div>
+              <div class="w-8 h-px bg-conduit-orange mb-4"></div>
+              <h3 class="font-display font-bold text-xl uppercase text-conduit-text mb-3 tracking-wide">{item.title}</h3>
+              <p class="text-conduit-muted text-sm leading-relaxed font-light">{item.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-28 bg-conduit-bg border-t border-conduit-border-dim relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-conduit-orange opacity-[0.04] rounded-full blur-[100px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+        <div class="reveal">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="h-px w-10 bg-conduit-orange"></span>
+            <span class="font-mono text-xs text-conduit-orange tracking-[0.2em] uppercase">Get in Touch</span>
+          </div>
+          <h2 class="font-display font-black text-[clamp(2.5rem,5vw,4rem)] uppercase text-conduit-text leading-tight mb-6">
+            Ready to Build?
+          </h2>
+          <p class="text-conduit-muted font-light text-lg leading-relaxed mb-10">
+            Tell us about your project. We'll assess scope, timeline, and budget — and get back to you within one business day.
+          </p>
+          <div class="space-y-4">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-px bg-conduit-orange"></span>
+              <span class="font-mono text-xs text-conduit-muted uppercase tracking-widest">Based in New Jersey</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-px bg-conduit-orange"></span>
+              <span class="font-mono text-xs text-conduit-muted uppercase tracking-widest">Deployed Nationwide</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-px bg-conduit-orange"></span>
+              <span class="font-mono text-xs text-conduit-muted uppercase tracking-widest">Response Within 1 Business Day</span>
+            </div>
+          </div>
+          <div class="mt-10 pt-10 border-t border-conduit-border-dim">
+            <p class="font-mono text-xs text-conduit-muted uppercase tracking-widest mb-2">Direct Email</p>
+            <a href="mailto:hello@conduitgroup.us" class="font-body text-conduit-orange hover:text-conduit-text transition-colors text-lg">
+              hello@conduitgroup.us
+            </a>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <form
+            action="https://formspree.io/f/REPLACE_WITH_YOUR_ID"
+            method="POST"
+            class="space-y-4"
+          >
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block font-mono text-xs text-conduit-muted uppercase tracking-widest mb-2">Name *</label>
+                <input
+                  type="text"
+                  name="name"
+                  required
+                  class="w-full bg-conduit-surface border border-conduit-border-dim text-conduit-text px-4 py-3 text-sm font-body focus:outline-none focus:border-conduit-orange transition-colors placeholder:text-conduit-muted placeholder:opacity-40"
+                  placeholder="Your name"
+                />
+              </div>
+              <div>
+                <label class="block font-mono text-xs text-conduit-muted uppercase tracking-widest mb-2">Company *</label>
+                <input
+                  type="text"
+                  name="company"
+                  required
+                  class="w-full bg-conduit-surface border border-conduit-border-dim text-conduit-text px-4 py-3 text-sm font-body focus:outline-none focus:border-conduit-orange transition-colors placeholder:text-conduit-muted placeholder:opacity-40"
+                  placeholder="Company name"
+                />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block font-mono text-xs text-conduit-muted uppercase tracking-widest mb-2">Email *</label>
+                <input
+                  type="email"
+                  name="email"
+                  required
+                  class="w-full bg-conduit-surface border border-conduit-border-dim text-conduit-text px-4 py-3 text-sm font-body focus:outline-none focus:border-conduit-orange transition-colors placeholder:text-conduit-muted placeholder:opacity-40"
+                  placeholder="you@company.com"
+                />
+              </div>
+              <div>
+                <label class="block font-mono text-xs text-conduit-muted uppercase tracking-widest mb-2">Phone</label>
+                <input
+                  type="tel"
+                  name="phone"
+                  class="w-full bg-conduit-surface border border-conduit-border-dim text-conduit-text px-4 py-3 text-sm font-body focus:outline-none focus:border-conduit-orange transition-colors placeholder:text-conduit-muted placeholder:opacity-40"
+                  placeholder="+1 (000) 000-0000"
+                />
+              </div>
+            </div>
+            <div>
+              <label class="block font-mono text-xs text-conduit-muted uppercase tracking-widest mb-2">Project Description *</label>
+              <textarea
+                name="message"
+                required
+                rows="5"
+                class="w-full bg-conduit-surface border border-conduit-border-dim text-conduit-text px-4 py-3 text-sm font-body focus:outline-none focus:border-conduit-orange transition-colors resize-none placeholder:text-conduit-muted placeholder:opacity-40"
+                placeholder="Describe your project — scope, location, timeline, and any relevant details..."
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="w-full py-4 bg-conduit-orange text-white font-semibold text-base tracking-wide hover:bg-conduit-orange-dim transition-colors group flex items-center justify-center gap-2"
+            >
+              Send Request
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-conduit-border-dim bg-conduit-surface py-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col md:flex-row items-center justify-between gap-4">
+      <span class="font-display font-black text-lg tracking-widest text-conduit-muted uppercase">
+        Conduit<span class="text-conduit-orange">.</span>Group
+      </span>
+      <span class="font-mono text-xs text-conduit-muted">
+        © {new Date().getFullYear()} Conduit Group LLC · New Jersey, USA
+      </span>
+      <a href="mailto:hello@conduitgroup.us" class="font-mono text-xs text-conduit-muted hover:text-conduit-orange transition-colors">
+        hello@conduitgroup.us
+      </a>
+    </div>
+  </footer>
+
+</Layout>
+
+<style>
+  .blueprint-grid {
+    background-image:
+      linear-gradient(rgba(61, 127, 212, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(61, 127, 212, 0.05) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .noise-overlay {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    background-size: 256px 256px;
+  }
+
+  .service-card {
+    transition: background-color 0.2s ease;
+  }
+  .service-card:hover {
+    background-color: #0d1118;
+  }
+
+  /* Scroll reveal */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-delay-1 { transition-delay: 0.12s; }
+  .reveal-delay-2 { transition-delay: 0.24s; }
+  .reveal-delay-3 { transition-delay: 0.36s; }
+
+  /* Nav scroll effect */
+  #nav.scrolled {
+    background-color: rgba(7, 8, 13, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
+
+<script>
+  // Scroll reveal
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    },
+    { threshold: 0.1 }
+  );
+  document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+  // Nav scroll effect
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 40) {
+      nav?.classList.add('scrolled');
+    } else {
+      nav?.classList.remove('scrolled');
+    }
+  });
+
+  // Mobile menu
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn?.addEventListener('click', () => {
+    mobileMenu?.classList.toggle('hidden');
+  });
+  mobileMenu?.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+  });
+</script>
